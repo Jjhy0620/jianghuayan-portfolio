@@ -32,7 +32,7 @@ window.SITE_DATA = {
 
   // 首页精选作品：点击后跳转到作品页对应区块
   featured: [
-    { title: "毕业设计 · 铜鼓工坊", sub: "演示视频 07:29 · 含程序下载", poster: "assets/graduation-poster.jpg", anchor: "graduation", badge: "毕业设计" },
+    { title: "毕业设计 · 铜鼓工坊", sub: "完整毕设页 · 演示 07:29 · 含程序下载", poster: "assets/graduation-poster.jpg", anchor: "graduation", view: "grad", badge: "毕业设计" },
     { title: "像素冒险闯关", sub: "Scratch 3 · 演示视频 01:13", poster: "assets/scratch-poster.jpg", anchor: "scratch-project", badge: "Scratch 3" },
     { title: "茶叶工艺交互体验", sub: "Unity · 演示视频 02:09", poster: "assets/tea-poster.jpg", anchor: "tea-project", badge: "课程作品" },
     { title: "草地派对", sub: "Blender · 动画短片 00:22", poster: "assets/party-poster.jpg", anchor: "party-project", badge: "期末作业" }

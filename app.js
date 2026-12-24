@@ -10,7 +10,7 @@
   var profile = data.profile || {};
   var contact = data.contact || {};
   var featured = Array.isArray(data.featured) ? data.featured : [];
-  var VIEWS = ["home", "works", "me"];
+  var VIEWS = ["home", "works", "grad", "me"];
 
   function esc(str) {
     return String(str == null ? "" : str)
@@ -70,8 +70,10 @@
       .join("");
 
     document.getElementById("home-featured").innerHTML = featured.map(function (f) {
+      var target = f.view || (f.anchor === "graduation" ? "grad" : "works");
+      var anchorAttr = target === "works" ? ' data-anchor="' + esc(f.anchor || "") + '"' : "";
       return (
-        '<button class="featured-item" type="button" data-go="works" data-anchor="' + esc(f.anchor) + '">' +
+        '<button class="featured-item" type="button" data-go="' + target + '"' + anchorAttr + '>' +
         '<div class="cover"><img src="' + esc(f.poster) + '" alt="' + esc(f.title) + '" />' +
         (f.badge ? '<span class="featured-badge">' + esc(f.badge) + "</span>" : "") +
         '<span class="play-badge">▶ 查看作品</span></div>' +
@@ -239,7 +241,7 @@
   }
 
   function readHash() {
-    var m = /^#\/(home|works|me)$/.exec(window.location.hash || "");
+    var m = /^#\/(home|works|grad|me)$/.exec(window.location.hash || "");
     return m ? m[1] : "home";
   }
 

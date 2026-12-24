@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#ffffff" />
-  <meta name="description" content="个人主页 · 首页、作品与关于我" />
+  <meta name="description" content="个人主页 · 首页、作品、毕设与关于我" />
   <title>个人主页</title>
   <link rel="stylesheet" href="style.css" />
   <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
@@ -72,10 +72,13 @@
                 <h2 id="graduation-title">铜鼓工坊</h2>
                 <p class="grad-sub">广西铜鼓文化交互体验作品 · Unity 3D</p>
               </div>
-              <div class="pill-row">
-                <span class="pill">Unity</span>
-                <span class="pill">交互设计</span>
-                <span class="pill">文化传播</span>
+              <div class="grad-head-side">
+                <div class="pill-row">
+                  <span class="pill">Unity</span>
+                  <span class="pill">交互设计</span>
+                  <span class="pill">文化传播</span>
+                </div>
+                <button class="text-link" type="button" data-go="grad">查看完整毕设 →</button>
               </div>
             </div>
 
@@ -341,6 +344,372 @@
         </div>
       </section>
 
+      <!-- ============ 毕设 ============ -->
+      <section class="view" id="view-grad" data-title="毕设" aria-label="毕业设计" hidden>
+        <div class="grad-page">
+          <!-- 顶部信息卡 -->
+          <article class="grad-hero">
+            <div class="grad-hero-media">
+              <img src="assets/grad-home.jpg" alt="《铜鼓工坊》主界面：左侧为标题与入口，右侧为三维工坊场景" />
+              <span class="grad-hero-badge">毕业设计 · 2026</span>
+            </div>
+            <div class="grad-hero-body">
+              <div class="grad-hero-top">
+                <div>
+                  <h2 class="grad-hero-title">铜鼓工坊</h2>
+                  <p class="grad-hero-sub">基于 Unity 的广西铜鼓文化交互体验设计</p>
+                </div>
+                <div class="pill-row">
+                  <span class="pill">Unity 2022.3 LTS</span>
+                  <span class="pill">C#</span>
+                  <span class="pill">交互体验</span>
+                </div>
+              </div>
+              <p class="grad-hero-lead">把识材、塑形、合范、浇注、脱范、修整六道工序，做成可以亲手完成、反复验证的虚拟工坊。使用者不是“看一面鼓”，而是在“做一面鼓”的过程里，理解器形、纹饰与铸造的关系。</p>
+              <div class="grad-hero-actions">
+                <button class="grad-btn primary" type="button" data-go="grad" data-anchor="grad-video">观看演示视频</button>
+                <button class="grad-btn" type="button" data-go="grad" data-anchor="grad-download">下载作品程序</button>
+                <span class="grad-hero-note">演示 07:29 · Windows 程序包 · 提取码 yeb4</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 01 基本信息 -->
+          <article class="grad-block" id="grad-info">
+            <header class="grad-block-head">
+              <span class="grad-index">01</span>
+              <div>
+                <h3>毕业设计基本信息</h3>
+                <p>题目、背景、主要功能与技术栈</p>
+              </div>
+            </header>
+
+            <dl class="grad-info-grid">
+              <div class="grad-info-item wide">
+                <dt>题目</dt>
+                <dd>铜鼓工坊 —— 基于 Unity 的广西铜鼓文化交互体验设计</dd>
+              </div>
+              <div class="grad-info-item">
+                <dt>项目类型</dt>
+                <dd>交互体验设计 · 数字媒体毕业设计</dd>
+              </div>
+              <div class="grad-info-item">
+                <dt>指导教师</dt>
+                <dd>黄宇静</dd>
+              </div>
+              <div class="grad-info-item">
+                <dt>完成时间</dt>
+                <dd>2026 年 12 月</dd>
+              </div>
+              <div class="grad-info-item">
+                <dt>运行形式</dt>
+                <dd>Windows 桌面程序 · 鼠标操作 · 1920×1080 参考分辨率</dd>
+              </div>
+              <div class="grad-info-item wide">
+                <dt>开发技术</dt>
+                <dd>Unity 2022.3 LTS · C# · UGUI / TextMeshPro · 内置渲染管线</dd>
+              </div>
+            </dl>
+
+            <div class="grad-two">
+              <div class="grad-text">
+                <h4>项目背景与设计目的</h4>
+                <p>铜鼓是广西常见的文化符号，但多数人只在展柜里看过它。毕业设计希望把“看”变成“做”：把铸造流程还原成六个可操作的环节，让使用者在选材、塑形、合范、浇注、脱范与修整中，看见参数怎样改变器形与纹饰，也想明白合范为什么要对齐、浇注为什么要稳定、冷却为什么要等待。</p>
+              </div>
+              <div class="grad-text">
+                <h4>主要功能</h4>
+                <div class="grad-mini-tags">
+                  <span>六环节工艺体验</span>
+                  <span>三条设计路线</span>
+                  <span>预测与验证</span>
+                  <span>双参数调节</span>
+                  <span>工具台</span>
+                  <span>纹饰描摹</span>
+                  <span>文化导览</span>
+                  <span>应用测评</span>
+                  <span>进度存档</span>
+                </div>
+                <h4>项目目标</h4>
+                <ul class="grad-goal-list">
+                  <li>完成六个环节各一次“预测—验证”，看到每一步的判定依据。</li>
+                  <li>识别铜料、泥料、夹钳等材料与工具的用途，分清器形与纹饰。</li>
+                  <li>完成一次纹饰描摹，并比较三类器形的轮廓差异。</li>
+                  <li>完成 12 道覆盖六个环节的应用测评题。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 实施过程 -->
+          <article class="grad-block" id="grad-process">
+            <header class="grad-block-head">
+              <span class="grad-index">02</span>
+              <div>
+                <h3>毕业设计实施过程</h3>
+                <p>从调研到成品的五个阶段</p>
+              </div>
+            </header>
+
+            <ol class="grad-timeline">
+              <li>
+                <span class="tl-num">01</span>
+                <div class="tl-head"><h4>选题与调研</h4></div>
+                <p class="tl-show"><b>展示内容</b>项目背景 · 文化调研 · 需求分析</p>
+                <p class="tl-text">围绕铜鼓在节庆、村寨与鼓舞中的使用语境查阅资料，梳理壮族、侗族、瑶族等不同线索，最终确定“以工序带知识、以操作带理解”的体验方向。</p>
+                <div class="tl-materials"><span>调研笔记</span><span>选题说明</span><span>参考条目</span></div>
+              </li>
+              <li>
+                <span class="tl-num">02</span>
+                <div class="tl-head"><h4>方案设计</h4></div>
+                <p class="tl-show"><b>展示内容</b>系统架构 · 功能设计 · 界面设计</p>
+                <p class="tl-text">确定“首页 — 文化导览 — 工艺实验 — 器物观赏 — 应用测评”五个入口，以及六环节主流程、三条设计路线和“预测 → 调参 → 运行 → 解释”的交互结构；界面以深青与铜金为主色。</p>
+                <div class="tl-materials"><span>流程规划</span><span>界面稿</span><span>路线设定</span></div>
+              </li>
+              <li>
+                <span class="tl-num">03</span>
+                <div class="tl-head"><h4>技术实现</h4></div>
+                <p class="tl-show"><b>展示内容</b>核心功能开发 · 关键技术实现</p>
+                <p class="tl-text">用 ScriptableObject 配置六份步骤数据，由 LearningModel 统一计算指标、三档判定与解释；界面在运行时按 1920×1080 生成；三面器型对照鼓由程序化网格构建；接入拟音、环境音、旁白、纹饰描摹与本地存档。</p>
+                <div class="tl-materials">
+                  <span>核心代码</span><span>场景截图</span>
+                  <button type="button" data-go="grad" data-anchor="grad-tech">查看关键实现</button>
+                </div>
+              </li>
+              <li>
+                <span class="tl-num">04</span>
+                <div class="tl-head"><h4>测试与优化</h4></div>
+                <p class="tl-show"><b>展示内容</b>功能测试 · 问题修复 · 体验优化</p>
+                <p class="tl-text">重点检查未预测就运行、参数越界、提前脱范、内芯偏移、浇注与冷却进度等边界场景；补上撤销与重做、单环节重置、自动存档与续学；把“错了”改成“错在哪、为什么、怎么改”的解释。</p>
+                <div class="tl-materials"><span>测试记录</span><span>迭代说明</span></div>
+              </li>
+              <li>
+                <span class="tl-num">05</span>
+                <div class="tl-head"><h4>最终成果</h4></div>
+                <p class="tl-show"><b>展示内容</b>系统功能 · 最终作品 · 项目演示</p>
+                <p class="tl-text">完成可运行的 Windows 程序包、7 分 29 秒完整演示视频，以及这份线上毕设展示页；演示覆盖知识导入、六步制作、器物观赏与总结测评。</p>
+                <div class="tl-materials">
+                  <button type="button" data-go="grad" data-anchor="grad-gallery">作品截图</button>
+                  <button type="button" data-go="grad" data-anchor="grad-video">演示视频</button>
+                  <button type="button" data-go="grad" data-anchor="grad-download">程序包</button>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <!-- 03 核心玩法与设计路线 -->
+          <article class="grad-block" id="grad-routes">
+            <header class="grad-block-head">
+              <span class="grad-index">03</span>
+              <div>
+                <h3>核心玩法与设计路线</h3>
+                <p>六道工序 · 三条路线 · 一组可比较的变量</p>
+              </div>
+            </header>
+
+            <h4 class="grad-subhead">六个工艺环节</h4>
+            <div class="grad-steps">
+              <div class="grad-step">
+                <span class="step-no">01</span>
+                <b>识材与工具</b>
+                <p>分辨铜料、泥料与各类工具，调节含水与均匀度。</p>
+              </div>
+              <div class="grad-step">
+                <span class="step-no">02</span>
+                <b>塑形与纹饰</b>
+                <p>拉高鼓身、收出腰线，比较器形与纹饰两个变量。</p>
+              </div>
+              <div class="grad-step">
+                <span class="step-no">03</span>
+                <b>内芯与合范</b>
+                <p>对齐内芯与外范，理解间隙如何决定鼓壁厚薄。</p>
+              </div>
+              <div class="grad-step">
+                <span class="step-no">04</span>
+                <b>熔炼与浇注</b>
+                <p>观察铜液自下而上充型，控制流量与热量损失。</p>
+              </div>
+              <div class="grad-step">
+                <span class="step-no">05</span>
+                <b>冷却与脱范</b>
+                <p>等余温降到判据，再用夹钳把鼓身从范中取出。</p>
+              </div>
+              <div class="grad-step">
+                <span class="step-no">06</span>
+                <b>修整与展示</b>
+                <p>打磨到适度区间，完成纹饰描摹并试听鼓声。</p>
+              </div>
+            </div>
+
+            <h4 class="grad-subhead">三条设计路线</h4>
+            <div class="grad-routes-grid">
+              <figure class="grad-route">
+                <div class="grad-route-cover">
+                  <img src="assets/grad-route-original.jpg" alt="匠心鼓 · 原作 三维器物图" loading="lazy" />
+                </div>
+                <figcaption>
+                  <b>匠心鼓 · 原作</b>
+                  <span>可同时调整鼓身高度与放射线数量，用来分开比较器形与纹饰两个变量。</span>
+                </figcaption>
+              </figure>
+              <figure class="grad-route">
+                <div class="grad-route-cover">
+                  <img src="assets/grad-route-dawn.jpg" alt="晨曦鼓 · 高腰鸟纹 三维器物图" loading="lazy" />
+                </div>
+                <figcaption>
+                  <b>晨曦鼓 · 高腰鸟纹</b>
+                  <span>不设放射线数量调节，轮廓由“拉高鼓身”“收出腰线”两个节点确定，纹饰固定为鸟纹与太阳纹。</span>
+                </figcaption>
+              </figure>
+              <figure class="grad-route">
+                <div class="grad-route-cover">
+                  <img src="assets/grad-route-ripple.jpg" alt="涟漪鼓 · 扁腹水波 三维器物图" loading="lazy" />
+                </div>
+                <figcaption>
+                  <b>涟漪鼓 · 扁腹水波</b>
+                  <span>不设放射线数量调节，轮廓由“展宽鼓面”这一节点确定，纹饰固定为同心纹与水波纹。</span>
+                </figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <!-- 04 最终成果展示 -->
+          <article class="grad-block" id="grad-gallery">
+            <header class="grad-block-head">
+              <span class="grad-index">04</span>
+              <div>
+                <h3>最终成果展示</h3>
+                <p>作品效果图 · 演示视频 · 关键技术与个人贡献</p>
+              </div>
+            </header>
+
+            <div class="grad-gallery">
+              <figure>
+                <img src="assets/grad-home.jpg" alt="《铜鼓工坊》主界面" loading="lazy" />
+                <figcaption>主界面：一面铜鼓，一段匠心</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/grad-stage1.jpg" alt="识材与工具环节：预测、调参与即时反馈" loading="lazy" />
+                <figcaption>环节 01「识材与工具」：先预测，再调参与验证</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/grad-stage2.jpg" alt="塑形与纹饰环节：鼓身高度与纹饰实时变化" loading="lazy" />
+                <figcaption>环节 02「塑形与纹饰」：鼓身与纹饰实时变化</figcaption>
+              </figure>
+              <figure>
+                <img src="assets/grad-gallery.jpg" alt="器物观赏：可旋转缩放的铜鼓与热点讲解" loading="lazy" />
+                <figcaption>器物观赏：可旋转缩放，热点讲解纹饰</figcaption>
+              </figure>
+            </div>
+
+            <div class="grad-video-wrap" id="grad-video">
+              <div class="video-title-row">
+                <h3>系统运行演示视频</h3>
+                <span class="video-meta">07:29 · 完整流程</span>
+              </div>
+              <video class="video-player" controls preload="metadata" playsinline
+                poster="assets/graduation-poster.jpg">
+                <source src="assets/毕业设计作品视频.mp4" type="video/mp4" />
+                您的浏览器不支持在线播放，请
+                <a href="assets/毕业设计作品视频.mp4" download="毕业设计作品视频.mp4">下载视频</a>观看。
+              </video>
+              <p class="video-caption">视频完整演示了从知识导入、六步制作流程，到器物观赏与总结测评的交互过程。</p>
+              <div class="video-highlights">
+                <span>01 知识导入</span>
+                <span>02 六步制作</span>
+                <span>03 导览与测评</span>
+              </div>
+            </div>
+
+            <div class="grad-tech" id="grad-tech">
+              <h4 class="grad-subhead">关键技术实现说明</h4>
+              <ol class="grad-tech-list">
+                <li>
+                  <b>数据驱动的六环节流程</b>
+                  <p>六个环节各配一份 ScriptableObject 步骤数据，题库以 JSON 提供 12 道应用题；LearningModel 集中计算每个环节的指标、三档结果与解释文案，界面只负责呈现，调整参数或文案时不必改动交互结构。</p>
+                </li>
+                <li>
+                  <b>预测—验证式的教学模型</b>
+                  <p>每环节两枚 0–100% 的滑杆，经确定性函数映射到三档结果：内芯偏移会让左右间隙此消彼长，浇注填充随流量与热损失变化，冷却余温按指数衰减到脱范判据。模型只作教学演示，不等同于真实铸造参数。</p>
+                </li>
+                <li>
+                  <b>运行时界面与程序化建模</b>
+                  <p>界面在运行时按 1920×1080 参考分辨率搭建，统一深青与铜金配色；器型对照鼓由代码生成网格与纹饰，石寨山式、北流式、麻江式三面示意无需外部模型资源。</p>
+                </li>
+                <li>
+                  <b>学习记录与声音</b>
+                  <p>本地 JSON 保存六个环节的预测、尝试、验证与测评成绩，支持断点续学；配合铸造拟音、工坊环境音、叙事旁白与 90 BPM 双节奏，让“听”也成为理解鼓的一段路径。</p>
+                </li>
+              </ol>
+            </div>
+
+            <div class="grad-innovation">
+              <div class="grad-innovation-card">
+                <h4>项目创新点</h4>
+                <ul>
+                  <li>用“做一面鼓”的六道工序组织知识，而不是图文浏览；</li>
+                  <li>先预测后验证，错误结果附原理解释，形成可反思的学习闭环；</li>
+                  <li>三条路线把器形与纹饰拆成可比较的变量，避免混为一谈；</li>
+                  <li>文化导览、节奏聆听与工坊操作同屏呈现，工艺与文化互为语境。</li>
+                </ul>
+              </div>
+              <div class="grad-innovation-card">
+                <h4>个人贡献</h4>
+                <ul>
+                  <li>选题与资料调研、体验目标与六环节流程设计；</li>
+                  <li>Unity 场景、交互、界面与教学模型的开发与整合；</li>
+                  <li>测试迭代、提示文案校对、演示视频与作品资料整理。</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 运行与下载 -->
+          <article class="grad-block" id="grad-download">
+            <header class="grad-block-head">
+              <span class="grad-index">05</span>
+              <div>
+                <h3>运行与下载</h3>
+                <p>完整程序包与作品资料</p>
+              </div>
+            </header>
+
+            <div class="grad-download-grid">
+              <div>
+                <div class="netdisk-box">
+                  <div class="netdisk-top">
+                    <span class="netdisk-source">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6.5 18.5A4.5 4.5 0 0 1 6 9.6a6 6 0 0 1 11.5-1.4A4.2 4.2 0 0 1 18 18.5z" />
+                        <path d="M12 11v6m-2.4-2.4L12 17l2.4-2.4" />
+                      </svg>
+                      百度网盘
+                    </span>
+                    <span class="netdisk-code">提取码 <b>yeb4</b>
+                      <button type="button" class="copy-btn" data-copy-value="yeb4">复制</button>
+                    </span>
+                  </div>
+                  <div class="netdisk-name">作品集文件</div>
+                  <p class="netdisk-desc">含《铜鼓工坊》Windows 程序包、演示视频与相关作品资料</p>
+                  <a class="netdisk-btn" href="https://pan.baidu.com/s/1WYMWZUY84Lkh98Av7wBPhA?pwd=yeb4" target="_blank" rel="noopener">
+                    打开网盘查看下载 <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+                <p class="file-note">下载后完整解压，双击运行「铜鼓工坊.exe」即可体验。</p>
+              </div>
+              <div class="grad-run-card">
+                <h4>运行说明</h4>
+                <dl class="grad-run-list">
+                  <div><dt>平台</dt><dd>Windows 10 / 11（64 位）</dd></div>
+                  <div><dt>操作</dt><dd>鼠标点击与拖动</dd></div>
+                  <div><dt>参考分辨率</dt><dd>1920 × 1080</dd></div>
+                  <div><dt>体验顺序</dt><dd>首页 → 文化导览 / 工艺实验 / 器物观赏 / 应用测评</dd></div>
+                </dl>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
       <!-- ============ 我 ============ -->
       <section class="view" id="view-me" data-title="我" aria-label="我" hidden>
         <div class="me-inner">
@@ -399,6 +768,14 @@
             <path d="M3.5 9.5h17M9.5 9.5v10" />
           </svg>
           <span>作品</span>
+        </button>
+        <button class="tab" type="button" data-view="grad">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2.8 9.2 12 4.8l9.2 4.4L12 13.6 2.8 9.2Z" />
+            <path d="M6.6 11.3v4.2c0 1.6 2.4 2.9 5.4 2.9s5.4-1.3 5.4-2.9v-4.2" />
+            <path d="M21.2 9.6v5" />
+          </svg>
+          <span>毕设</span>
         </button>
         <button class="tab" type="button" data-view="me">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
