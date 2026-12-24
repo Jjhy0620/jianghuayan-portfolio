@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="个人主页 · 首页、作品与关于我" />
+  <title>个人主页</title>
+  <link rel="stylesheet" href="style.css" />
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 顶部标题栏 -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <h1 class="topbar-title" id="page-title">首页</h1>
+      </div>
+    </header>
+
+    <main class="main" id="main">
+      <!-- ============ 首页 ============ -->
+      <section class="view is-active" id="view-home" data-title="首页" aria-label="首页">
+        <div class="home-inner">
+          <div class="hero">
+            <div class="avatar avatar-lg" id="home-avatar" aria-hidden="true"></div>
+            <h2 class="hero-name" id="home-name">姓名</h2>
+            <p class="hero-role" id="home-role">职业 / 身份</p>
+          </div>
+
+          <div class="rule"></div>
+
+          <article class="intro-panel">
+            <h3 class="section-title">个人简介</h3>
+            <p class="intro-text" id="home-intro"></p>
+            <div class="skill-list" id="home-skills"></div>
+          </article>
+
+          <div class="rule"></div>
+
+          <section class="contact-strip">
+            <div class="contact-strip-head">
+              <h3 class="section-title">联系方式</h3>
+              <div class="pill-row" id="home-tags"></div>
+            </div>
+            <div class="contact-links" id="home-contacts"></div>
+          </section>
+
+          <section class="featured">
+            <div class="featured-head">
+              <h3 class="section-title">精选作品</h3>
+              <button class="text-link" type="button" data-go="works">查看全部 →</button>
+            </div>
+            <div class="featured-grid" id="home-featured"></div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ============ 作品 ============ -->
+      <section class="view" id="view-works" data-title="作品" aria-label="作品" hidden>
+        <div class="works-inner">
+          <div class="works-head">
+            <p class="works-kicker">PORTFOLIO</p>
+            <p class="works-sub">毕业设计与课程作品展示</p>
+          </div>
+
+          <!-- 毕业设计作品 -->
+          <section class="graduation" id="graduation" aria-labelledby="graduation-title">
+            <div class="graduation-head">
+              <div>
+                <span class="grad-badge">毕业设计</span>
+                <h2 id="graduation-title">铜鼓工坊</h2>
+                <p class="grad-sub">广西铜鼓文化交互体验作品 · Unity 3D</p>
+              </div>
+              <div class="pill-row">
+                <span class="pill">Unity</span>
+                <span class="pill">交互设计</span>
+                <span class="pill">文化传播</span>
+              </div>
+            </div>
+
+            <div class="graduation-layout">
+              <!-- 视频 -->
+              <div class="video-panel">
+                <div class="video-title-row">
+                  <h3>毕业设计作品视频</h3>
+                  <span class="video-meta">07:29 · 作品演示</span>
+                </div>
+                <video class="video-player" controls preload="metadata" playsinline
+                  poster="assets/graduation-poster.jpg">
+                  <source src="assets/毕业设计作品视频.mp4" type="video/mp4" />
+                  您的浏览器不支持在线播放，请
+                  <a href="assets/毕业设计作品视频.mp4" download="毕业设计作品视频.mp4">下载视频</a>观看。
+                </video>
+                <p class="video-caption">视频完整演示了从知识导入、六步制作流程，到器物观赏与总结测评的交互过程。</p>
+                <div class="video-highlights">
+                  <span>01 知识导入</span>
+                  <span>02 六步制作</span>
+                  <span>03 导览与测评</span>
+                </div>
+              </div>
+
+              <!-- 文字说明与配套文件 -->
+              <aside class="graduation-side">
+                <div class="side-block">
+                  <h3>作品简介</h3>
+                  <p>《铜鼓工坊》是一款以广西铜鼓文化为主题的 Unity 交互体验作品。它把铜鼓的构造、纹饰与铸造工艺放进可动手操作的虚拟工坊里，让使用者在“做一面鼓”的过程中了解它背后的节庆、纪念与共同生活意义。</p>
+                </div>
+                <div class="side-block">
+                  <h3>主要内容</h3>
+                  <ul class="feature-list">
+                    <li><b>六步制作流程</b>：识材与工具 → 塑形与纹饰 → 内芯与合范 → 熔炼与浇注 → 冷却与脱范 → 修整与展示</li>
+                    <li><b>参数观察与验证</b>：调整鼓身高度、放射线数量等参数，实时查看纹饰与形制变化</li>
+                    <li><b>文化导览与测评</b>：器物观赏、知识回顾、12 题应用测评，选错会给出概念解析</li>
+                  </ul>
+                </div>
+                <div class="side-block side-block-last">
+                  <h3>作品文件下载</h3>
+                  <div class="netdisk-box">
+                    <div class="netdisk-top">
+                      <span class="netdisk-source">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M6.5 18.5A4.5 4.5 0 0 1 6 9.6a6 6 0 0 1 11.5-1.4A4.2 4.2 0 0 1 18 18.5z" />
+                          <path d="M12 11v6m-2.4-2.4L12 17l2.4-2.4" />
+                        </svg>
+                        百度网盘
+                      </span>
+                      <span class="netdisk-code">提取码 <b>yeb4</b>
+                        <button type="button" class="copy-btn" data-copy-value="yeb4">复制</button>
+                      </span>
+                    </div>
+                    <div class="netdisk-name">作品集文件</div>
+                    <p class="netdisk-desc">含《铜鼓工坊》Windows 程序包及相关作品资料</p>
+                    <a class="netdisk-btn" href="https://pan.baidu.com/s/1WYMWZUY84Lkh98Av7wBPhA?pwd=yeb4" target="_blank" rel="noopener">
+                      打开网盘查看下载 <span aria-hidden="true">→</span>
+                    </a>
+                  </div>
+                  <p class="file-note">下载后完整解压，双击运行「铜鼓工坊.exe」即可体验。</p>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <!-- 茶叶工艺交互作品 -->
+          <section class="graduation project-secondary" id="tea-project" aria-labelledby="tea-title">
+            <div class="graduation-head">
+              <div>
+                <span class="grad-badge">课程作品</span>
+                <h2 id="tea-title">茶叶工艺交互体验</h2>
+                <p class="grad-sub">Unity 虚拟制茶实践 · 操作演示</p>
+              </div>
+              <div class="pill-row">
+                <span class="pill">Unity</span>
+                <span class="pill">交互体验</span>
+                <span class="pill">传统文化</span>
+              </div>
+            </div>
+
+            <div class="graduation-layout">
+              <div class="video-panel">
+                <div class="video-title-row">
+                  <h3>茶叶工艺演示视频</h3>
+                  <span class="video-meta">02:09 · 操作演示</span>
+                </div>
+                <video class="video-player" controls preload="metadata" playsinline
+                  poster="assets/tea-poster.jpg">
+                  <source src="assets/茶叶.mp4" type="video/mp4" />
+                  您的浏览器不支持在线播放，请
+                  <a href="assets/茶叶.mp4" download="茶叶.mp4">下载视频</a>观看。
+                </video>
+                <p class="video-caption">视频演示了从茶园采集、竹匾筛选到烘焙处理的完整交互流程。</p>
+                <div class="video-highlights">
+                  <span>01 茶园采集</span>
+                  <span>02 摊青筛选</span>
+                  <span>03 烘焙体验</span>
+                </div>
+              </div>
+
+              <aside class="graduation-side">
+                <div class="side-block">
+                  <h3>作品简介</h3>
+                  <p>《茶叶工艺交互体验》是一款以制茶工序为主题的 Unity 交互作品。它把鲜叶采集、摊青筛选与烘焙等环节做成可动手操作的场景，用鼠标跟着提示完成每一步，在体验中认识传统茶叶加工流程。</p>
+                </div>
+                <div class="side-block">
+                  <h3>主要内容</h3>
+                  <ul class="feature-list">
+                    <li><b>茶园采集</b>：在茶园场景中采摘鲜叶，进入制茶流程</li>
+                    <li><b>摊青与筛选</b>：按画面提示在竹匾中操作茶叶，完成筛选与摊放</li>
+                    <li><b>烘焙处理</b>：将茶叶放入烘焙设备，观察并推进烘焙过程</li>
+                  </ul>
+                </div>
+                <div class="side-block side-block-last">
+                  <h3>作品文件下载</h3>
+                  <div class="netdisk-box">
+                    <div class="netdisk-top">
+                      <span class="netdisk-source">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M6.5 18.5A4.5 4.5 0 0 1 6 9.6a6 6 0 0 1 11.5-1.4A4.2 4.2 0 0 1 18 18.5z" />
+                          <path d="M12 11v6m-2.4-2.4L12 17l2.4-2.4" />
+                        </svg>
+                        百度网盘
+                      </span>
+                      <span class="netdisk-code">提取码 <b>yeb4</b>
+                        <button type="button" class="copy-btn" data-copy-value="yeb4">复制</button>
+                      </span>
+                    </div>
+                    <div class="netdisk-name">作品集文件</div>
+                    <p class="netdisk-desc">含《茶叶工艺交互体验》及相关作品资料</p>
+                    <a class="netdisk-btn" href="https://pan.baidu.com/s/1WYMWZUY84Lkh98Av7wBPhA?pwd=yeb4" target="_blank" rel="noopener">
+                      打开网盘查看下载 <span aria-hidden="true">→</span>
+                    </a>
+                  </div>
+                  <p class="file-note">打开后可在「作品集文件」中查看并下载对应作品资料。</p>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <!-- Blender 期末作业：草地派对 -->
+          <section class="graduation project-secondary" id="party-project" aria-labelledby="party-title">
+            <div class="graduation-head">
+              <div>
+                <span class="grad-badge">Blender 期末作业</span>
+                <h2 id="party-title">草地派对</h2>
+                <p class="grad-sub">3D 动画短片 · 班级第 5 组</p>
+              </div>
+              <div class="pill-row">
+                <span class="pill">Blender</span>
+                <span class="pill">3D 动画</span>
+                <span class="pill">场景设计</span>
+              </div>
+            </div>
+
+            <div class="graduation-layout">
+              <div class="video-panel">
+                <div class="video-title-row">
+                  <h3>草地派对动画短片</h3>
+                  <span class="video-meta">00:22 · Blender 期末作业</span>
+                </div>
+                <video class="video-player" controls preload="metadata" playsinline
+                  poster="assets/party-poster.jpg">
+                  <source src="assets/草地派对.mp4" type="video/mp4" />
+                  您的浏览器不支持在线播放，请
+                  <a href="assets/草地派对.mp4" download="草地派对.mp4">下载视频</a>观看。
+                </video>
+                <p class="video-caption">从草地营地的全景缓缓推进到小狗与小猫的野餐互动，呈现轻松明快的童话氛围。</p>
+                <div class="video-highlights">
+                  <span>01 场景搭建</span>
+                  <span>02 角色动画</span>
+                  <span>03 材质渲染</span>
+                </div>
+              </div>
+
+              <aside class="graduation-side">
+                <div class="side-block">
+                  <h3>作品简介</h3>
+                  <p>《草地派对》是 Blender 课程的期末小组作业。作品以柔和低饱和的卡通风格搭建了一处草地野餐场景：露营面包车、树形凉亭、野餐布与花丛草木共同构成温暖的空间，小狗与小猫在其中的互动让画面更有故事感。</p>
+                </div>
+                <div class="side-block">
+                  <h3>制作内容</h3>
+                  <ul class="feature-list">
+                    <li><b>场景建模</b>：草地、树木、露营车、野餐布与食物道具的造型与布局</li>
+                    <li><b>角色动画</b>：小狗与小猫的动作设计、镜头推进与节奏衔接</li>
+                    <li><b>材质与渲染</b>：柔和配色、自然光氛围与成片输出</li>
+                  </ul>
+                </div>
+                <div class="side-block side-block-last">
+                  <h3>作业信息</h3>
+                  <dl class="meta-list">
+                    <div class="meta-item"><dt>课程</dt><dd>Blender 三维制作</dd></div>
+                    <div class="meta-item"><dt>形式</dt><dd>小组动画短片</dd></div>
+                    <div class="meta-item"><dt>制作工具</dt><dd>Blender</dd></div>
+                    <div class="meta-item"><dt>时长</dt><dd>约 22 秒</dd></div>
+                  </dl>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <!-- Scratch 3 作品 -->
+          <section class="graduation project-secondary" id="scratch-project" aria-labelledby="scratch-title">
+            <div class="graduation-head">
+              <div>
+                <span class="grad-badge">Scratch 3 作品</span>
+                <h2 id="scratch-title">像素冒险闯关</h2>
+                <p class="grad-sub">Scratch 3 编程作品 · 游戏实录</p>
+              </div>
+              <div class="pill-row">
+                <span class="pill">Scratch 3</span>
+                <span class="pill">像素游戏</span>
+                <span class="pill">互动编程</span>
+              </div>
+            </div>
+
+            <div class="graduation-layout">
+              <div class="video-panel">
+                <div class="video-title-row">
+                  <h3>Scratch3 作品演示视频</h3>
+                  <span class="video-meta">01:13 · 游戏实录</span>
+                </div>
+                <video class="video-player" controls preload="metadata" playsinline
+                  poster="assets/scratch-poster.jpg">
+                  <source src="assets/Scratch3作品视频.mp4" type="video/mp4" />
+                  您的浏览器不支持在线播放，请
+                  <a href="assets/Scratch3作品视频.mp4" download="Scratch3作品视频.mp4">下载视频</a>观看。
+                </video>
+                <p class="video-caption">从森林中与狐狸交手，到荒漠古寺挑战 Boss，完整演示了战斗、血条变化与场景切换。</p>
+                <div class="video-highlights">
+                  <span>01 角色控制</span>
+                  <span>02 战斗判定</span>
+                  <span>03 场景切换</span>
+                </div>
+              </div>
+
+              <aside class="graduation-side">
+                <div class="side-block">
+                  <h3>作品简介</h3>
+                  <p>《像素冒险闯关》是用 Scratch 3 制作的像素风动作小游戏。玩家操控剑客角色在森林与荒漠古寺等场景中前进，与狐狸和 Boss 对战，配合血量显示、受击反馈与对话提示推进闯关流程。</p>
+                </div>
+                <div class="side-block">
+                  <h3>制作内容</h3>
+                  <ul class="feature-list">
+                    <li><b>角色与造型</b>：像素风主角、狐狸与 Boss 的造型绘制及动作切换</li>
+                    <li><b>游戏机制</b>：移动与攻击控制、血量计算、受击判定与气泡提示</li>
+                    <li><b>关卡与界面</b>：森林、荒漠古寺等多场景切换，以及血条与状态栏布局</li>
+                  </ul>
+                </div>
+                <div class="side-block side-block-last">
+                  <h3>作品信息</h3>
+                  <dl class="meta-list">
+                    <div class="meta-item"><dt>制作工具</dt><dd>Scratch 3</dd></div>
+                    <div class="meta-item"><dt>作品类型</dt><dd>像素动作闯关</dd></div>
+                    <div class="meta-item"><dt>玩法</dt><dd>操控 · 对战</dd></div>
+                    <div class="meta-item"><dt>演示时长</dt><dd>约 1 分 13 秒</dd></div>
+                  </dl>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+        </div>
+      </section>
+
+      <!-- ============ 我 ============ -->
+      <section class="view" id="view-me" data-title="我" aria-label="我" hidden>
+        <div class="me-inner">
+          <div class="me-grid">
+            <!-- 左卡：头像 / 姓名 / 状态 -->
+            <article class="card profile-card">
+              <div class="avatar avatar-md" id="me-avatar" aria-hidden="true"></div>
+              <h2 class="profile-name" id="me-name">姓名</h2>
+              <p class="profile-role" id="me-role">学生</p>
+              <p class="profile-account" id="me-account">@账号名称</p>
+              <div class="status-line">
+                <span class="status-dot"></span>
+                <span id="me-status">在校学习中</span>
+              </div>
+              <div class="pill-row profile-tags" id="me-tags"></div>
+            </article>
+
+            <!-- 右卡：简介 / 联系方式 / 资料 -->
+            <article class="card info-card">
+              <div class="info-block">
+                <h3 class="section-title">个人简介</h3>
+                <p class="info-text" id="me-intro"></p>
+                <div class="skill-list" id="me-skills"></div>
+              </div>
+              <div class="info-block">
+                <div class="info-head-row">
+                  <h3 class="section-title">联系方式</h3>
+                  <a class="primary-link compact" id="me-contact-link" href="mailto:2658145186@qq.com">发邮件 →</a>
+                </div>
+                <div class="contact-grid" id="me-contacts"></div>
+              </div>
+              <div class="info-block info-block-last">
+                <h3 class="section-title">资料</h3>
+                <dl class="meta-list" id="me-meta"></dl>
+                <p class="cloud-note" id="cloud-status" role="status" aria-live="polite" hidden></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 底部导航 -->
+    <nav class="tabbar" aria-label="主导航">
+      <div class="tabbar-inner">
+        <button class="tab is-active" type="button" data-view="home" aria-current="page">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3.5 10.5 12 3.8l8.5 6.7" />
+            <path d="M5.8 9.6V19a1 1 0 0 0 1 1h3.4v-5.2h3.6V20h3.4a1 1 0 0 0 1-1V9.6" />
+          </svg>
+          <span>首页</span>
+        </button>
+        <button class="tab" type="button" data-view="works">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3.5" y="4.5" width="17" height="15" rx="2.5" />
+            <path d="M3.5 9.5h17M9.5 9.5v10" />
+          </svg>
+          <span>作品</span>
+        </button>
+        <button class="tab" type="button" data-view="me">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8.2" r="3.6" />
+            <path d="M5 20a7 7 0 0 1 14 0" />
+          </svg>
+          <span>我</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="site-data.js"></script>
+  <script src="cloud.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
